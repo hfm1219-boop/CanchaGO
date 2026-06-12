@@ -1,0 +1,6 @@
+{
+  "name": "Club OS",
+  "description": "Sistema operativo de control interno para clubes deportivos: gestión de reservas de pádel, cuentas abiertas de restaurante/bar tipo POS, inventario básico, cobros con división de pagos y cierres de caja por turno.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

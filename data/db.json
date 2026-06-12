@@ -1,0 +1,559 @@
+{
+  "club": {
+    "id": "club-1",
+    "name": "Padel Club Cartagena",
+    "tax_id": "901.357.924-1",
+    "city": "Cartagena",
+    "address": "Km 1 Vía Mamonal, Sector Albornoz, Cartagena, Bolívar, Colombia",
+    "phone": "+57 300 852 9631",
+    "email": "contacto@padelclubcartagena.com",
+    "is_active": true,
+    "slug": "padel-club-cartagena",
+    "public_description": "Padel Club Cartagena es el primer e histórico club de pádel cubierto en Cartagena de Indias, Bolívar. Contamos con 2 canchas techadas con la mejor iluminación, clases personalizadas con entrenadores certificados, shop con equipamiento profesional, excelente zona social & bar y parqueadero privado vigilado. ¡La máxima experiencia de pádel caribeño!",
+    "public_logo_url": "",
+    "public_cover_image_url": "https://images.unsplash.com/photo-1554068865-24bccd4e34b8?auto=format&fit=crop&q=80&w=800",
+    "accepts_public_reservations": true
+  },
+  "users": [
+    {
+      "id": "user-admin",
+      "club_id": "club-1",
+      "name": "Camila Administradora",
+      "email": "admin@clubos.com",
+      "password_hash": "admin",
+      "role": "admin",
+      "is_active": true,
+      "created_at": "2026-01-01T08:00:00.000Z"
+    },
+    {
+      "id": "user-reception",
+      "club_id": "club-1",
+      "name": "Felipe Recepción",
+      "email": "caja@clubos.com",
+      "password_hash": "caja",
+      "role": "reception",
+      "is_active": true,
+      "created_at": "2026-01-01T08:00:00.000Z"
+    },
+    {
+      "id": "user-bar",
+      "club_id": "club-1",
+      "name": "Mateo Bar",
+      "email": "bar@clubos.com",
+      "password_hash": "bar",
+      "role": "bar",
+      "is_active": true,
+      "created_at": "2026-01-01T08:00:00.000Z"
+    }
+  ],
+  "courts": [
+    {
+      "id": "court-1",
+      "club_id": "club-1",
+      "name": "Cancha Cristal 1",
+      "sport_type": "padel",
+      "status": "active",
+      "base_price_60": 80000,
+      "base_price_90": 120000
+    },
+    {
+      "id": "court-2",
+      "club_id": "club-1",
+      "name": "Cancha Cristal 2",
+      "sport_type": "padel",
+      "status": "active",
+      "base_price_60": 80000,
+      "base_price_90": 120000
+    },
+    {
+      "id": "court-3",
+      "club_id": "club-1",
+      "name": "Cancha Panorámica WPT 3",
+      "sport_type": "padel",
+      "status": "active",
+      "base_price_60": 90000,
+      "base_price_90": 135000
+    },
+    {
+      "id": "court-4",
+      "club_id": "club-1",
+      "name": "Cancha Single 4",
+      "sport_type": "padel",
+      "status": "maintenance",
+      "base_price_60": 50000,
+      "base_price_90": 75000
+    }
+  ],
+  "business_hours": [
+    {
+      "id": "hour-0",
+      "club_id": "club-1",
+      "day_of_week": 0,
+      "opens_at": "06:00",
+      "closes_at": "23:00",
+      "is_closed": false
+    },
+    {
+      "id": "hour-1",
+      "club_id": "club-1",
+      "day_of_week": 1,
+      "opens_at": "06:00",
+      "closes_at": "23:00",
+      "is_closed": false
+    },
+    {
+      "id": "hour-2",
+      "club_id": "club-1",
+      "day_of_week": 2,
+      "opens_at": "06:00",
+      "closes_at": "23:00",
+      "is_closed": false
+    },
+    {
+      "id": "hour-3",
+      "club_id": "club-1",
+      "day_of_week": 3,
+      "opens_at": "06:00",
+      "closes_at": "23:00",
+      "is_closed": false
+    },
+    {
+      "id": "hour-4",
+      "club_id": "club-1",
+      "day_of_week": 4,
+      "opens_at": "06:00",
+      "closes_at": "23:00",
+      "is_closed": false
+    },
+    {
+      "id": "hour-5",
+      "club_id": "club-1",
+      "day_of_week": 5,
+      "opens_at": "06:00",
+      "closes_at": "23:00",
+      "is_closed": false
+    },
+    {
+      "id": "hour-6",
+      "club_id": "club-1",
+      "day_of_week": 6,
+      "opens_at": "06:00",
+      "closes_at": "23:00",
+      "is_closed": false
+    }
+  ],
+  "customers": [
+    {
+      "id": "cust-1",
+      "club_id": "club-1",
+      "name": "Juan Carlos Gómez",
+      "phone": "3124567890",
+      "email": "jc.gomez@gmail.com",
+      "document_number": "1017123456",
+      "notes": "Jugador regular, prefiere cancha panorámica.",
+      "is_active": true,
+      "created_at": "2026-02-15T14:30:00.000Z"
+    },
+    {
+      "id": "cust-2",
+      "club_id": "club-1",
+      "name": "María Paula Restrepo",
+      "phone": "3159876543",
+      "email": "mp.restrepo@hotmail.com",
+      "document_number": "1036876543",
+      "notes": "Suele jugar los fines de semana en la mañana.",
+      "is_active": true,
+      "created_at": "2026-03-01T09:15:00.000Z"
+    },
+    {
+      "id": "cust-3",
+      "club_id": "club-1",
+      "name": "Santiago Aristizábal",
+      "phone": "3005554321",
+      "notes": "Organizador de torneos internos.",
+      "is_active": true,
+      "created_at": "2026-04-10T11:00:00.000Z"
+    },
+    {
+      "id": "cust-1780420108602",
+      "club_id": "club-1",
+      "name": "Juan Perez",
+      "phone": "311111111",
+      "email": "juan@gmail.com",
+      "is_active": true,
+      "created_at": "2026-06-02T17:08:28.602Z"
+    }
+  ],
+  "reservations": [
+    {
+      "id": "res-demo-1",
+      "club_id": "club-1",
+      "court_id": "court-1",
+      "customer_id": "cust-1",
+      "start_time": "2026-06-02T08:30:00.000Z",
+      "end_time": "2026-06-02T10:00:00.000Z",
+      "duration_minutes": 90,
+      "status": "finished",
+      "price": 120000,
+      "notes": "Entrenamiento matutino doble",
+      "created_by_user_id": "user-reception",
+      "created_at": "2026-06-01T08:30:00.000Z",
+      "updated_at": "2026-06-02T15:33:26.756Z"
+    },
+    {
+      "id": "res-demo-2",
+      "club_id": "club-1",
+      "court_id": "court-2",
+      "customer_id": "cust-2",
+      "start_time": "2026-06-02T11:00:00.000Z",
+      "end_time": "2026-06-02T12:00:00.000Z",
+      "duration_minutes": 60,
+      "status": "confirmed",
+      "price": 80000,
+      "notes": "Clase particular",
+      "created_by_user_id": "user-reception",
+      "created_at": "2026-06-01T11:00:00.000Z",
+      "updated_at": "2026-06-02T15:33:26.756Z"
+    },
+    {
+      "id": "res-demo-3",
+      "club_id": "club-1",
+      "court_id": "court-3",
+      "customer_id": "cust-3",
+      "start_time": "2026-06-02T19:00:00.000Z",
+      "end_time": "2026-06-02T20:30:00.000Z",
+      "duration_minutes": 90,
+      "status": "pending",
+      "price": 135000,
+      "notes": "Torneo de fin de mes",
+      "created_by_user_id": "user-reception",
+      "created_at": "2026-06-02T15:33:26.756Z",
+      "updated_at": "2026-06-02T15:33:26.756Z"
+    },
+    {
+      "id": "res-1780420108602",
+      "club_id": "club-1",
+      "court_id": "court-1",
+      "customer_id": "cust-1780420108602",
+      "start_time": "2026-06-03T11:00:00.000Z",
+      "end_time": "2026-06-03T12:30:00.000Z",
+      "duration_minutes": 90,
+      "status": "confirmed",
+      "price": 120000,
+      "notes": "asss",
+      "created_by_user_id": "public_portal",
+      "created_at": "2026-06-02T17:08:28.602Z",
+      "updated_at": "2026-06-02T17:09:09.739Z",
+      "source": "public_portal",
+      "public_request_token": "req_8GD4859HY",
+      "requested_at": "2026-06-02T17:08:28.602Z",
+      "public_created_ip": "127.0.0.1",
+      "public_user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+    }
+  ],
+  "accounts": [
+    {
+      "id": "acc-demo-1",
+      "club_id": "club-1",
+      "reservation_id": "res-demo-1",
+      "customer_id": "cust-1",
+      "court_id": "court-1",
+      "visible_name": "Cancha 1 - Juan Carlos",
+      "status": "closed",
+      "subtotal": 147000,
+      "discount_total": 0,
+      "total": 147000,
+      "paid_total": 147000,
+      "balance_due": 0,
+      "opened_by_user_id": "user-reception",
+      "closed_by_user_id": "user-reception",
+      "opened_at": "2026-06-02T08:30:00.000Z",
+      "closed_at": "2026-06-02T10:15:00.000Z",
+      "lines": [
+        {
+          "id": "line-1",
+          "account_id": "acc-demo-1",
+          "line_type": "court_service",
+          "description": "Servicio Cancha Cristal 1 (90 min)",
+          "quantity": 1,
+          "unit_price": 120000,
+          "estimated_unit_cost": 0,
+          "total": 120000,
+          "created_by_user_id": "user-reception",
+          "created_at": "2026-06-02T08:30:00.000Z"
+        },
+        {
+          "id": "line-2",
+          "account_id": "acc-demo-1",
+          "product_id": "prod-gatorade",
+          "line_type": "bar_product",
+          "description": "Gatorade Mandarina 500ml",
+          "quantity": 2,
+          "unit_price": 6000,
+          "estimated_unit_cost": 3000,
+          "total": 12000,
+          "created_by_user_id": "user-bar",
+          "created_at": "2026-06-02T08:30:00.000Z"
+        },
+        {
+          "id": "line-3",
+          "account_id": "acc-demo-1",
+          "product_id": "prod-pala",
+          "line_type": "rental",
+          "description": "Alquiler Pala Bullpadel Avant",
+          "quantity": 1,
+          "unit_price": 15000,
+          "estimated_unit_cost": 0,
+          "total": 15000,
+          "created_by_user_id": "user-reception",
+          "created_at": "2026-06-02T08:30:00.000Z"
+        }
+      ],
+      "participants": []
+    },
+    {
+      "id": "acc-demo-2",
+      "club_id": "club-1",
+      "reservation_id": null,
+      "customer_id": null,
+      "court_id": null,
+      "visible_name": "Mesa Terraza 2",
+      "status": "open",
+      "subtotal": 40500,
+      "discount_total": 0,
+      "total": 40500,
+      "paid_total": 0,
+      "balance_due": 40500,
+      "opened_by_user_id": "user-bar",
+      "opened_at": "2026-06-02T15:33:26.756Z",
+      "lines": [
+        {
+          "id": "line-4",
+          "account_id": "acc-demo-2",
+          "product_id": "prod-corona",
+          "line_type": "bar_product",
+          "description": "Cerveza Corona Extra 355ml",
+          "quantity": 4,
+          "unit_price": 9000,
+          "estimated_unit_cost": 4500,
+          "total": 36000,
+          "created_by_user_id": "user-bar",
+          "created_at": "2026-06-02T15:33:26.756Z"
+        },
+        {
+          "id": "line-5",
+          "account_id": "acc-demo-2",
+          "product_id": "prod-papas",
+          "line_type": "bar_product",
+          "description": "Papas Margarita Pollo Max",
+          "quantity": 1,
+          "unit_price": 4500,
+          "estimated_unit_cost": 2200,
+          "total": 4500,
+          "created_by_user_id": "user-bar",
+          "created_at": "2026-06-02T15:33:26.756Z"
+        }
+      ],
+      "participants": []
+    }
+  ],
+  "payments": [
+    {
+      "id": "pay-1",
+      "club_id": "club-1",
+      "account_id": "acc-demo-1",
+      "cash_shift_id": "demo-shift-1",
+      "received_by_user_id": "user-reception",
+      "amount": 147000,
+      "payment_method": "bank_transfer",
+      "reference": "TRANS-88192",
+      "received_at": "2026-06-02T10:15:00.000Z",
+      "notes": "Pago completo transferencia bancaria."
+    }
+  ],
+  "cash_shifts": [
+    {
+      "id": "demo-shift-1",
+      "club_id": "club-1",
+      "opened_by_user_id": "user-reception",
+      "opened_at": "2026-06-02T06:00:00.000Z",
+      "opening_cash_amount": 150000,
+      "expected_cash_amount": 150000,
+      "status": "open"
+    }
+  ],
+  "product_categories": [
+    {
+      "id": "cat-1",
+      "club_id": "club-1",
+      "name": "Servicios de Cancha",
+      "slug": "cancha"
+    },
+    {
+      "id": "cat-2",
+      "club_id": "club-1",
+      "name": "Agua de Mesa",
+      "slug": "agua"
+    },
+    {
+      "id": "cat-3",
+      "club_id": "club-1",
+      "name": "Hidratantes",
+      "slug": "hidratantes"
+    },
+    {
+      "id": "cat-4",
+      "club_id": "club-1",
+      "name": "Cervezas",
+      "slug": "cerveza"
+    },
+    {
+      "id": "cat-5",
+      "club_id": "club-1",
+      "name": "Snacks",
+      "slug": "snacks"
+    },
+    {
+      "id": "cat-6",
+      "club_id": "club-1",
+      "name": "Alquileres",
+      "slug": "alquileres"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-gatorade",
+      "club_id": "club-1",
+      "category_id": "cat-3",
+      "name": "Gatorade Mandarina 500ml",
+      "product_type": "product",
+      "sale_price": 6000,
+      "estimated_cost": 3000,
+      "tracks_inventory": true,
+      "is_alcoholic": false,
+      "is_active": true,
+      "created_at": "2026-01-10T10:00:00.000Z"
+    },
+    {
+      "id": "prod-agua",
+      "club_id": "club-1",
+      "category_id": "cat-2",
+      "name": "Agua Brisa s/gas 600ml",
+      "product_type": "product",
+      "sale_price": 3500,
+      "estimated_cost": 1200,
+      "tracks_inventory": true,
+      "is_alcoholic": false,
+      "is_active": true,
+      "created_at": "2026-01-10T10:00:00.000Z"
+    },
+    {
+      "id": "prod-club",
+      "club_id": "club-1",
+      "category_id": "cat-4",
+      "name": "Cerveza Club Colombia Dorada",
+      "product_type": "product",
+      "sale_price": 7000,
+      "estimated_cost": 3500,
+      "tracks_inventory": true,
+      "is_alcoholic": true,
+      "is_active": true,
+      "created_at": "2026-01-10T10:00:00.000Z"
+    },
+    {
+      "id": "prod-corona",
+      "club_id": "club-1",
+      "category_id": "cat-4",
+      "name": "Cerveza Corona Extra 355ml",
+      "product_type": "product",
+      "sale_price": 9000,
+      "estimated_cost": 4500,
+      "tracks_inventory": true,
+      "is_alcoholic": true,
+      "is_active": true,
+      "created_at": "2026-01-10T10:00:00.000Z"
+    },
+    {
+      "id": "prod-papas",
+      "club_id": "club-1",
+      "category_id": "cat-5",
+      "name": "Papas Margarita Pollo Max",
+      "product_type": "product",
+      "sale_price": 4500,
+      "estimated_cost": 2200,
+      "tracks_inventory": true,
+      "is_alcoholic": false,
+      "is_active": true,
+      "created_at": "2026-01-10T10:00:00.000Z"
+    },
+    {
+      "id": "prod-pala",
+      "club_id": "club-1",
+      "category_id": "cat-6",
+      "name": "Alquiler Pala Bullpadel Avant",
+      "product_type": "rental",
+      "sale_price": 15000,
+      "estimated_cost": 0,
+      "tracks_inventory": false,
+      "is_alcoholic": false,
+      "is_active": true,
+      "created_at": "2026-01-10T10:00:00.000Z"
+    }
+  ],
+  "inventory_stocks": [
+    {
+      "id": "st-1",
+      "club_id": "club-1",
+      "product_id": "prod-gatorade",
+      "quantity_on_hand": 23,
+      "minimum_quantity": 5,
+      "updated_at": "2026-06-02T10:15:00.000Z"
+    },
+    {
+      "id": "st-2",
+      "club_id": "club-1",
+      "product_id": "prod-agua",
+      "quantity_on_hand": 40,
+      "minimum_quantity": 10,
+      "updated_at": "2026-05-30T12:00:00.000Z"
+    },
+    {
+      "id": "st-3",
+      "club_id": "club-1",
+      "product_id": "prod-club",
+      "quantity_on_hand": 12,
+      "minimum_quantity": 8,
+      "updated_at": "2026-05-30T12:00:00.000Z"
+    },
+    {
+      "id": "st-4",
+      "club_id": "club-1",
+      "product_id": "prod-corona",
+      "quantity_on_hand": 30,
+      "minimum_quantity": 6,
+      "updated_at": "2026-05-30T12:00:00.000Z"
+    },
+    {
+      "id": "st-5",
+      "club_id": "club-1",
+      "product_id": "prod-papas",
+      "quantity_on_hand": 18,
+      "minimum_quantity": 4,
+      "updated_at": "2026-05-30T12:00:00.000Z"
+    }
+  ],
+  "inventory_movements": [
+    {
+      "id": "mv-demo-1",
+      "club_id": "club-1",
+      "product_id": "prod-gatorade",
+      "movement_type": "sale_exit",
+      "quantity": -2,
+      "unit_cost": 3000,
+      "account_id": "acc-demo-1",
+      "created_by_user_id": "user-reception",
+      "created_at": "2026-06-02T10:15:00.000Z"
+    }
+  ],
+  "receipts": []
+}
